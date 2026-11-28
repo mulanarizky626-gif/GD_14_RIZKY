@@ -47,7 +47,7 @@ class Investor {
     }
 }
 
-// ===== Kode pengujian (jangan diubah) =====
+
 const bbca = new Saham("BBCA", 9000);
 const andi = new Investor("Andi", 100);
 const budi = new Investor("Budi", 500);
